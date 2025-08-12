@@ -1,0 +1,1 @@
+{"version":3,"file":"isOwner.d.ts","sourceRoot":"","sources":["../../src/middleware/isOwner.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAG/D,eAAO,MAAM,OAAO,GAAU,KAAK,OAAO,EAAE,KAAK,QAAQ,EAAE,MAAM,YAAY,4DA6B5E,CAAC"}
